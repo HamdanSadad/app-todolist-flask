@@ -1,0 +1,181 @@
+/* RESET RINGAN */
+* {
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 30px;
+    margin: 0;
+}
+
+/* JUDUL */
+h1 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* TABLE */
+table {
+    width: 95%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    border-bottom: 1px solid #e0e0e0;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: #f0f0f0;
+    font-weight: bold;
+}
+
+tr:hover {
+    background: #f9f9f9;
+}
+
+/* LINK / ICON */
+a {
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0 6px;
+}
+
+/* STATUS WARNA */
+.status.todo {
+    color: #555;
+    font-weight: bold;
+}
+
+.status.in-progress {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.status.pending {
+    color: #ff9800;
+    font-weight: bold;
+}
+
+.status.complete {
+    color: #28a745;
+    font-weight: bold;
+}
+
+/* FLOATING ACTION BUTTON */
+.fab {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 34px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.fab:hover {
+    background: #0056b3;
+}
+
+/* ========================= */
+/* MODAL (VERSI DIPERBAIKI) */
+/* ========================= */
+
+/* MODAL OVERLAY */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(3px);
+    z-index: 999;
+}
+
+/* MODAL BOX */
+.modal-content {
+    position: relative;
+    background: #ffffff;
+    width: 420px;
+    max-width: 90%;
+    margin: auto;
+    margin-top: 8%;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    animation: slideDown 0.35s ease;
+}
+
+/* ANIMASI */
+@keyframes slideDown {
+    from {
+        transform: translateY(-30px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* FORM ELEMENT */
+.modal-content input,
+.modal-content textarea,
+.modal-content select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* TEXTAREA */
+.modal-content textarea {
+    resize: none;
+    min-height: 80px;
+}
+
+/* BUTTON SUBMIT */
+.modal-content button {
+    width: 100%;
+    padding: 10px;
+    background: #007bff;
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.modal-content button:hover {
+    background: #0056b3;
+}
+
+/* CLOSE BUTTON */
+.close {
+    position: absolute;
+    right: 18px;
+    top: 14px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #999;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #000;
+}
